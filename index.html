@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en" class="lenis">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Eternal Legacy — A cinematic journey through Cristiano Ronaldo's legendary career. From Madeira to Immortality.">
+  <meta name="keywords" content="Cristiano Ronaldo, CR7, Football, Legacy, GOAT, Career">
+  <meta name="author" content="The Eternal Legacy">
+  <meta name="theme-color" content="#000000">
+  
+  
+  <meta property="og:title" content="The Eternal Legacy — Cristiano Ronaldo">
+  <meta property="og:description" content="A cinematic journey through football's greatest legend.">
+  <meta property="og:type" content="website">
+
+  <title>Cristiano Ronaldo</title>
+
+  
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/animations.css">
+
+  
+  <link rel="preload" as="image" href="images/Selebrasi Siuuu/library_upload_21_2018_12_996x664_selebrasi-ronaldo_0e544ca.jpg">
+
+  
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+<div class="preloader" id="preloader">
+    <div class="preloader__logo">The Eternal <span>Legacy</span></div>
+    <div class="preloader__bar-container">
+      <div class="preloader__bar" id="preloader-bar"></div>
+    </div>
+    <div class="preloader__counter" id="preloader-counter">0%</div>
+  </div>
+<main class="main-content" id="main-content">
+<section class="hero section" id="hero" data-section="hero">
+      <div class="hero__bg">
+        <video
+          src="Video Pendek/1.mp4"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="images/Selebrasi Siuuu/1.jpg"
+        ></video>
+      </div>
+
+      
+      <div class="hero__particles">
+        <canvas id="hero-particles" class="particles-canvas"></canvas>
+      </div>
+
+      <div class="hero__content">
+        <h1 class="hero__title">
+          <span class="line"><span class="line-inner">Cristiano</span></span>
+          <span class="line"><span class="line-inner">Ronaldo</span></span>
+        </h1>
+        <div class="hero__divider"></div>
+        <p class="hero__subtitle">From Madeira to the World Stage</p>
+      </div>
+    </section>
+<section class="chapter section" id="childhood" data-section="childhood">
+      <div class="chapter__bg-image">
+        <img src="images/Ronaldo kecil di Madeira/1.jpg"
+             alt="Young Ronaldo in Madeira">
+      </div>
+
+      <div class="chapter__year">1985</div>
+
+      <div class="chapter__content">
+        <div class="chapter__text">
+          <span class="chapter__era">Chapter I — The Dream</span>
+          <h2 class="chapter__title">Madeira</h2>
+          <p class="chapter__subtitle">Where legends are born from nothing</p>
+          <div class="chapter__description">
+            <p>Born on February 5, 1985, in Funchal, Madeira — a small island where football was more than a game. It was a way out. The boy who swept streets and slept in dorms carried one thing money couldn't buy: an unbreakable will.</p>
+            <p>From the narrow alleys of Santo António to the dusty pitches of Andorinha, a dream was taking shape that would reshape football forever.</p>
+          </div>
+          <blockquote class="chapter__quote">
+            "I wasn't the most talented. I was the most determined."
+            <span class="chapter__quote-author">— Cristiano Ronaldo</span>
+          </blockquote>
+        </div>
+
+        <div class="chapter__image-container">
+          <img src="images/Ronaldo kecil di Madeira/2.jpg"
+               alt="Young Cristiano in Madeira">
+        </div>
+      </div>
+    </section>
+<section class="chapter section" id="sporting" data-section="sporting">
+      <div class="chapter__bg-image">
+        <img src="images/Sporting CP/1.jpg"
+             alt="Ronaldo at Sporting CP">
+      </div>
+
+      <div class="chapter__year">2002</div>
+
+      <div class="chapter__content chapter__content--reverse">
+        <div class="chapter__image-container">
+          <img src="images/Sporting CP/2.jpg"
+               alt="Young Ronaldo at Sporting">
+        </div>
+
+        <div class="chapter__text">
+          <img src="Logo/sporting cp.webp" alt="Sporting CP Logo" class="chapter__club-logo">
+          <span class="chapter__era">Chapter II — First Light</span>
+          <h2 class="chapter__title">Sporting CP</h2>
+          <p class="chapter__subtitle">Where the world first noticed</p>
+          <div class="chapter__description">
+            <p>At Sporting's academy in Lisbon, the raw talent from Madeira was sculpted into something extraordinary. He was faster, more skilled, more hungry than anyone around him.</p>
+            <p>A pre-season friendly against Manchester United would change everything. The young boy from Madeira didn't just play — he announced himself to the world.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+<section class="chapter section" id="manchester-united" data-section="manchester-united">
+      <div class="chapter__bg-image">
+        <img src="images/Manchester United 2000/1.jpg"
+             alt="Ronaldo at Manchester United">
+      </div>
+
+      <div class="chapter__year">2003</div>
+
+      <div class="chapter__content">
+        <div class="chapter__text">
+          <img src="Logo/manchester united.webp" alt="Manchester United Logo" class="chapter__club-logo">
+          <span class="chapter__era">Chapter III — Transformation</span>
+          <h2 class="chapter__title">Manchester<br>United</h2>
+          <p class="chapter__subtitle">The theatre of dreams became his stage</p>
+          <div class="chapter__description">
+            <p>Sir Alex Ferguson saw what others couldn't — not just talent, but an unquenchable fire. Under the greatest manager in football history, Ronaldo transformed from a flashy winger into a lethal, complete footballer.</p>
+            <p>The Premier League, the Champions League, his first Ballon d'Or. At Old Trafford, the boy became a man, and the man became a legend.</p>
+          </div>
+          <blockquote class="chapter__quote">
+            "He is the most gifted player I have ever managed."
+            <span class="chapter__quote-author">— Sir Alex Ferguson</span>
+          </blockquote>
+        </div>
+
+        <div class="chapter__image-container">
+          <img src="images/Manchester United 2000/2.jpg"
+               alt="Ronaldo's first Ballon d'Or">
+        </div>
+      </div>
+    </section>
+<section class="chapter section" id="real-madrid" data-section="real-madrid">
+      <div class="chapter__bg-image">
+        <img src="images/Real Madrid/1.jpg"
+             alt="Santiago Bernabéu Stadium">
+      </div>
+
+      <div class="chapter__year">2009</div>
+
+      <div class="chapter__content chapter__content--reverse">
+        <div class="chapter__image-container">
+          <img src="images/Real Madrid/2.webp"
+               alt="Ronaldo at Real Madrid">
+        </div>
+
+        <div class="chapter__text">
+          <img src="Logo/real madrid.webp" alt="Real Madrid Logo" class="chapter__club-logo">
+          <span class="chapter__era">Chapter IV — The Prime</span>
+          <h2 class="chapter__title gradient-text">Real Madrid</h2>
+          <p class="chapter__subtitle">Where greatness was redefined</p>
+          <div class="chapter__description">
+            <p>A world-record transfer. A new galaxy of stars. But one shone brightest. At the Santiago Bernabéu, Ronaldo didn't just break records — he obliterated them. 450 goals. 4 Champions League titles. 4 Ballon d'Or trophies in white.</p>
+            <p>La Décima. The bicycle kick against Juventus. The hat-trick at Molineux. Every season, a new chapter of dominance that the world had never witnessed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+<section class="chapter section" id="juventus" data-section="juventus">
+      <div class="chapter__bg-image">
+        <img src="images/Juventus/1.jpg"
+             alt="Ronaldo at Juventus">
+      </div>
+
+      <div class="chapter__year">2018</div>
+
+      <div class="chapter__content">
+        <div class="chapter__text">
+          <img src="Logo/juventus.png" alt="Juventus Logo" class="chapter__club-logo">
+          <span class="chapter__era">Chapter V — New Frontiers</span>
+          <h2 class="chapter__title">Juventus</h2>
+          <p class="chapter__subtitle">Conquering a new kingdom</p>
+          <div class="chapter__description">
+            <p>At 33, most players slow down. Ronaldo moved to Serie A and proved age is just a number. Two Scudetti, two Supercoppa Italiana, and a relentless hunger that defined Italian football's modern era.</p>
+            <p>101 goals in 134 appearances. Turin witnessed the same fire that burned in Madeira, Manchester, and Madrid. The machine never stops.</p>
+          </div>
+        </div>
+
+        <div class="chapter__image-container">
+          <img src="images/Juventus/2.jpg"
+               alt="Ronaldo celebrating at Juventus">
+        </div>
+      </div>
+    </section>
+<section class="chapter section" id="return-mu" data-section="return-mu">
+      <div class="chapter__bg-image">
+        <img src="images/Kembali ke MU/1.jpeg"
+             alt="Ronaldo returns to Manchester United">
+      </div>
+
+      <div class="chapter__year">2021</div>
+
+      <div class="chapter__content chapter__content--reverse">
+        <div class="chapter__image-container">
+          <img src="images/Kembali ke MU/2.jpeg"
+               alt="Ronaldo back at Old Trafford">
+        </div>
+
+        <div class="chapter__text">
+          <img src="Logo/manchester united.webp" alt="Manchester United Logo" class="chapter__club-logo">
+          <span class="chapter__era">Chapter VI — Homecoming</span>
+          <h2 class="chapter__title">Return to<br>Manchester</h2>
+          <p class="chapter__subtitle">The prodigal son returns</p>
+          <div class="chapter__description">
+            <p>When Old Trafford chanted his name once more, time stood still. The return was emotional, poetic — a love story written across decades. The stadium that made him roared louder than ever before.</p>
+            <p>Even in a team struggling to find its identity, Ronaldo's brilliance was undeniable. 27 goals in his return season. Some things never change.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+<section class="chapter section portugal-accent" id="portugal" data-section="portugal">
+      <div class="chapter__bg-image">
+        <img src="images/Portugal Euro 2016/1.jpg"
+             alt="Ronaldo with Portugal">
+      </div>
+
+      <div class="chapter__year">2016</div>
+
+      <div class="chapter__content">
+        <div class="chapter__text">
+          <span class="chapter__era">Chapter VII — The Nation's Heart</span>
+          <h2 class="chapter__title">Portugal</h2>
+          <p class="chapter__subtitle">For the flag. For the people. For history.</p>
+          <div class="chapter__description">
+            <p>July 10, 2016. Paris. Tears of pain became tears of glory. An injury couldn't stop him — from the sideline, he coached, he screamed, he willed his nation to its first-ever European Championship.</p>
+            <p>The UEFA Nations League followed. The all-time international goalscoring record shattered. For Portugal, Ronaldo isn't just a player. He is the heartbeat of a nation.</p>
+          </div>
+          <blockquote class="chapter__quote">
+            "Playing for Portugal is the greatest honor of my life."
+            <span class="chapter__quote-author">— Cristiano Ronaldo</span>
+          </blockquote>
+        </div>
+
+        <div class="chapter__image-container">
+          <img src="images/Portugal Euro 2016/2.jpg"
+               alt="Ronaldo lifting trophy for Portugal">
+        </div>
+      </div>
+    </section>
+<section class="chapter section" id="al-nassr" data-section="al-nassr">
+      <div class="chapter__bg-image">
+        <img src="images/Al-Nassr/1.jpeg"
+             alt="Ronaldo at Al Nassr">
+      </div>
+
+      <div class="chapter__year">2023</div>
+
+      <div class="chapter__content chapter__content--reverse">
+        <div class="chapter__image-container">
+          <img src="images/Al-Nassr/2.webp"
+               alt="Ronaldo playing for Al Nassr">
+        </div>
+
+        <div class="chapter__text">
+          <img src="Logo/al nassr.png" alt="Al Nassr Logo" class="chapter__club-logo">
+          <span class="chapter__era">Chapter VIII — New Horizons</span>
+          <h2 class="chapter__title">Al Nassr</h2>
+          <p class="chapter__subtitle">Changing the game, globally</p>
+          <div class="chapter__description">
+            <p>They said he was finished. They said it was just for the money. But Ronaldo did what Ronaldo always does — he silenced the doubters. Record-breaking seasons in the Saudi Pro League, a new audience of millions, and football's global footprint expanded to new frontiers.</p>
+            <p>Goals kept flowing. Records kept falling. The hunger remained insatiable. Some flames are simply eternal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+<section class="stats section" id="statistics" data-section="statistics">
+      <div class="stats__inner">
+        <div class="stats__header">
+          <p class="stats__label">Career Numbers</p>
+          <h2 class="stats__title">The Record Breaker</h2>
+        </div>
+
+        
+        <div class="model-viewer model-viewer--stats" data-model="assets 3d/ball.glb" data-camera-z="4.5" data-camera-y="0" data-rotate-speed="2">
+          <div class="model-viewer__loading">
+            <span class="model-viewer__loading-text">Loading 3D</span>
+            <div class="model-viewer__loading-bar"></div>
+          </div>
+        </div>
+
+        <div class="stats__grid" id="stats-grid">
+          
+          <div class="stat-card">
+            <div class="stat-card__number">
+              <span class="stat-counter" data-stat-target="976">0</span>
+              <span class="stat-card__suffix">+</span>
+            </div>
+            <div class="stat-card__label">Goals</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-card__number">
+              <span class="stat-counter" data-stat-target="304">0</span>
+              <span class="stat-card__suffix">+</span>
+            </div>
+            <div class="stat-card__label">Assists</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-card__number">
+              <span class="stat-counter" data-stat-target="1300">0</span>
+              <span class="stat-card__suffix">+</span>
+            </div>
+            <div class="stat-card__label">Matches</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-card__number">
+              <span class="stat-counter" data-stat-target="36">0</span>
+            </div>
+            <div class="stat-card__label">Trophies</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-card__number">
+              <span class="stat-counter" data-stat-target="5">0</span>
+            </div>
+            <div class="stat-card__label">Ballon d'Or</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-card__number">
+              <span class="stat-counter" data-stat-target="5">0</span>
+            </div>
+            <div class="stat-card__label">Champions League</div>
+          </div>
+        </div>
+      </div>
+    </section>
+<section class="farewell section" id="farewell" data-section="farewell">
+      <div class="farewell__content">
+        <h2 class="farewell__title">The Final Chapter</h2>
+        <p class="farewell__subtitle">A tribute to the man who gave everything to the beautiful game.</p>
+
+        <div class="farewell__video-wrapper">
+          <video
+            class="farewell__video"
+            src="Video Pendek/retirement.mp4"
+            poster=""
+            playsinline
+            preload="metadata"
+          ></video>
+
+          
+          <div class="farewell__play-overlay" id="farewell-play-overlay">
+            <button class="farewell__play-btn" id="farewell-play-btn" aria-label="Play video">
+              <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="40" cy="40" r="39" stroke="rgba(212,175,55,0.6)" stroke-width="2"/>
+                <polygon points="32,24 60,40 32,56" fill="#D4AF37"/>
+              </svg>
+            </button>
+          </div>
+
+          
+          <div class="farewell__controls" id="farewell-controls">
+            <div class="farewell__progress-bar" id="farewell-progress-bar">
+              <div class="farewell__progress-fill" id="farewell-progress-fill"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+<section class="legacy section" id="legacy" data-section="legacy">
+      <div class="legacy__particles">
+        <canvas id="legacy-particles" class="particles-canvas"></canvas>
+      </div>
+
+      <div class="legacy__content">
+        
+        <div class="model-viewer model-viewer--legacy" data-model="assets 3d/ballon_dor.glb" data-camera-z="3.8" data-camera-y="0.3" data-rotate-speed="2.0" style="margin-top: 0; margin-bottom: var(--space-md);">
+          <div class="model-viewer__loading">
+            <span class="model-viewer__loading-text">Loading 3D</span>
+            <div class="model-viewer__loading-bar"></div>
+          </div>
+        </div>
+
+        <h2 class="legacy__main-text gold-glow-pulse">
+          "The Greatest<br>Of All Time"
+        </h2>
+
+        <p class="legacy__sub-text">
+          Obrigado, Cristiano.
+        </p>
+      </div>
+    </section>
+
+  </main>
+<audio id="bg-audio" preload="none" loop>
+    <source src="Audio/CR7 On Fire.mp3" type="audio/mpeg">
+  </audio>
+
+  
+  <button class="audio-toggle" id="audio-toggle" aria-label="Toggle background music">
+    <div class="audio-toggle__bars">
+      <div class="audio-toggle__bar"></div>
+      <div class="audio-toggle__bar"></div>
+      <div class="audio-toggle__bar"></div>
+      <div class="audio-toggle__bar"></div>
+    </div>
+  </button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+
+  
+  <script src="js/particles.js"></script>
+  <script src="js/scroll.js"></script>
+  <script src="js/timeline.js"></script>
+  <script src="js/main.js"></script>
+
+  
+  <script type="module" src="js/three-viewer.js?v=2"></script>
+
+</body>
+</html>
